@@ -4,34 +4,45 @@
 
 The application features a modern, multi-section layout with a focus on presenting product details and interactive contact forms.
 
-🔗 **Live Demo:** https://julia-hertseva.github.io/my-bike/
-📂 **Repository:** https://github.com/Julia-Hertseva/my-bike
+👉 **[Live Demo](https://Julia-Hertseva.github.io/my-bike/)**
 
 ---
 
-✨ Architectural Highlights
+## ✨ Architectural Highlights
 
-This project emphasizes modern and scalable CSS architecture:
+This project emphasizes a **modern and scalable CSS architecture** using clean structure and best practices.
 
-Modular SCSS Structure:
+### 📂 Modular SCSS Structure
 
-Styles are imported and organized using a modular file system (main.scss).
+- Organized in a **modular file system** (`main.scss`)
+- Clear separation of concerns via:
+  - `variables.scss`
+  - `mixins.scss`
+  - component-specific styles
+- Easier maintenance, flexibility, and scalability
 
-Separation of concerns is maintained with dedicated files for utilities (variables.scss, mixins.scss) and specific blocks.
+### 🧩 BEM Methodology
 
-BEM Methodology:
+- Class naming follows **BEM convention**
+- Provides:
+  - Isolation of styles
+  - Improved readability
+  - Predictable component behavior
 
-All CSS class names follow the Block-Element-Modifier (BEM) convention, ensuring style isolation, readability, and predictability.
+### 🧮 Custom Adaptive Grid System
 
-Custom Adaptive Grid System:
+The layout is powered by a **custom CSS grid** logic based on SCSS mixins.
 
-The layout is driven by a custom, robust CSS Grid approach defined within the SCSS mixins.
+Responsive column structure:
 
-The grid system utilizes multi-breakpoint definitions to manage column layout dynamically:
+| Device     | Columns |
+|------------|---------|
+| Mobile     | 2       |
+| Tablet     | 6       |
+| Desktop    | 12      |
 
-Mobile: 2 columns
-Tablet: 6 columns
-Desktop: 12 columns
+- Multi-breakpoint approach ensures dynamic adaptation of components
+- Designed for **consistency** and **pixel-perfect layout control**
 
 ---
 
